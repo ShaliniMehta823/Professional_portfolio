@@ -88,7 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
     =====================================================*/
 
     const revealElements = document.querySelectorAll(
-    "section, .project-card, .skill-box"
+    "section, .project-card, .skill-box, .experience-card"
 );
     function revealElementsOnScroll() {
         const trigger = window.innerHeight * 0.85;
@@ -134,12 +134,12 @@ document.addEventListener("DOMContentLoaded", () => {
     =====================================================*/
 
     const roles = [
-        "Data Scientist",
-        "Machine Learning Engineer",
-        "MIS Executive",
-        "Data Analyst",
+        "Data Science",
+        "Machine Learning",
+        "Business Analysis",
+        "Data Analysis",
         "NLP Enthusiast",
-        "Consultant"
+        
     ];
 
     const typingElement = document.getElementById("typing-text");
