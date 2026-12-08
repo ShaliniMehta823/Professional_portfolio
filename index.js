@@ -139,6 +139,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "Business Analysis",
         "Data Analysis",
         "NLP Enthusiast",
+        "Consultancy",
         
     ];
 
